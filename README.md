@@ -18,3 +18,4 @@ Senior Full-Stack, AI & Automation Engineer based in **Casablanca, Morocco** wit
 - [`cubrid-lab/cubrid-client`](https://github.com/cubrid-lab/cubrid-client/pull/419) — *C / Python* (`PR #419` · Merged)
 - [`esploro-group/regllm`](https://github.com/esploro-group/regllm/pull/312) — *Python* (`PR #312` · Merged)
 - [`argon-lab/argon-agents`](https://github.com/argon-lab/argon-agents/pull/79) — *Python* (`PR #79` · Merged)
+- [`F3-Nation/f3-nation`](https://github.com/F3-Nation/f3-nation/pull/2532) — *TypeScript* (`PR #2532` · Merged)
